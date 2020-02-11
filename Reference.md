@@ -3,3 +3,5 @@
 [The ultimate GameBoy talk](https://www.youtube.com/watch?v=HyzD8pNlpwI)
 
 [Blog post - Coffee GB](https://blog.rekawek.eu/2017/02/09/coffee-gb/)
+
+[Awesome collection of resources](https://github.com/gbdev/awesome-gbdev)
